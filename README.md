@@ -1,7 +1,7 @@
 # 🌍 Traveloop — AI-Powered Travel Planning Platform
 
 > *Built for Odoo x Parul University Hackathon 2026*  
-> **Team**: Yash Ashok Goti (Lead), Khushi Tiwari, Vinit Vishwakarma
+> **Team**: Yash Ashok Goti (Lead), Khushi Tiwari, Vinit Vishwakarma and Satyam Patel
 
 ---
 
